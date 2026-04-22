@@ -1,0 +1,5 @@
+Mateusz Siemieniuk 24 0,98
+Aleksandra Masiejczyk 20 0,51
+Janusz Kowalski 34 0,99
+Szymon Masiejczyk 15 0,01
+Stanislaw Polski 88 0,99

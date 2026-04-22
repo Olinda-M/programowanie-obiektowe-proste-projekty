@@ -1,0 +1,16 @@
+C:\Users\olama\source\repos\Zadanie_7_Csharp_Figury2\Zadanie_7_Csharp_Figury2\bin\Debug\net5.0\Zadanie_7_Csharp_Figury2.exe
+C:\Users\olama\source\repos\Zadanie_7_Csharp_Figury2\Zadanie_7_Csharp_Figury2\bin\Debug\net5.0\Zadanie_7_Csharp_Figury2.deps.json
+C:\Users\olama\source\repos\Zadanie_7_Csharp_Figury2\Zadanie_7_Csharp_Figury2\bin\Debug\net5.0\Zadanie_7_Csharp_Figury2.runtimeconfig.json
+C:\Users\olama\source\repos\Zadanie_7_Csharp_Figury2\Zadanie_7_Csharp_Figury2\bin\Debug\net5.0\Zadanie_7_Csharp_Figury2.runtimeconfig.dev.json
+C:\Users\olama\source\repos\Zadanie_7_Csharp_Figury2\Zadanie_7_Csharp_Figury2\bin\Debug\net5.0\Zadanie_7_Csharp_Figury2.dll
+C:\Users\olama\source\repos\Zadanie_7_Csharp_Figury2\Zadanie_7_Csharp_Figury2\bin\Debug\net5.0\Zadanie_7_Csharp_Figury2.pdb
+C:\Users\olama\source\repos\Zadanie_7_Csharp_Figury2\Zadanie_7_Csharp_Figury2\obj\Debug\net5.0\Zadanie_7_Csharp_Figury2.csproj.AssemblyReference.cache
+C:\Users\olama\source\repos\Zadanie_7_Csharp_Figury2\Zadanie_7_Csharp_Figury2\obj\Debug\net5.0\Zadanie_7_Csharp_Figury2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\olama\source\repos\Zadanie_7_Csharp_Figury2\Zadanie_7_Csharp_Figury2\obj\Debug\net5.0\Zadanie_7_Csharp_Figury2.AssemblyInfoInputs.cache
+C:\Users\olama\source\repos\Zadanie_7_Csharp_Figury2\Zadanie_7_Csharp_Figury2\obj\Debug\net5.0\Zadanie_7_Csharp_Figury2.AssemblyInfo.cs
+C:\Users\olama\source\repos\Zadanie_7_Csharp_Figury2\Zadanie_7_Csharp_Figury2\obj\Debug\net5.0\Zadanie_7_Csharp_Figury2.csproj.CoreCompileInputs.cache
+C:\Users\olama\source\repos\Zadanie_7_Csharp_Figury2\Zadanie_7_Csharp_Figury2\obj\Debug\net5.0\Zadanie_7_Csharp_Figury2.dll
+C:\Users\olama\source\repos\Zadanie_7_Csharp_Figury2\Zadanie_7_Csharp_Figury2\obj\Debug\net5.0\refint\Zadanie_7_Csharp_Figury2.dll
+C:\Users\olama\source\repos\Zadanie_7_Csharp_Figury2\Zadanie_7_Csharp_Figury2\obj\Debug\net5.0\Zadanie_7_Csharp_Figury2.pdb
+C:\Users\olama\source\repos\Zadanie_7_Csharp_Figury2\Zadanie_7_Csharp_Figury2\obj\Debug\net5.0\Zadanie_7_Csharp_Figury2.genruntimeconfig.cache
+C:\Users\olama\source\repos\Zadanie_7_Csharp_Figury2\Zadanie_7_Csharp_Figury2\obj\Debug\net5.0\ref\Zadanie_7_Csharp_Figury2.dll

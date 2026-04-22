@@ -1,0 +1,16 @@
+C:\Users\olama\source\repos\Zadanie_2_Pliki_Csharp\Zadanie_2_Pliki_Csharp\bin\Debug\net5.0\Zadanie_2_Pliki_Csharp.exe
+C:\Users\olama\source\repos\Zadanie_2_Pliki_Csharp\Zadanie_2_Pliki_Csharp\bin\Debug\net5.0\Zadanie_2_Pliki_Csharp.deps.json
+C:\Users\olama\source\repos\Zadanie_2_Pliki_Csharp\Zadanie_2_Pliki_Csharp\bin\Debug\net5.0\Zadanie_2_Pliki_Csharp.runtimeconfig.json
+C:\Users\olama\source\repos\Zadanie_2_Pliki_Csharp\Zadanie_2_Pliki_Csharp\bin\Debug\net5.0\Zadanie_2_Pliki_Csharp.runtimeconfig.dev.json
+C:\Users\olama\source\repos\Zadanie_2_Pliki_Csharp\Zadanie_2_Pliki_Csharp\bin\Debug\net5.0\Zadanie_2_Pliki_Csharp.dll
+C:\Users\olama\source\repos\Zadanie_2_Pliki_Csharp\Zadanie_2_Pliki_Csharp\bin\Debug\net5.0\Zadanie_2_Pliki_Csharp.pdb
+C:\Users\olama\source\repos\Zadanie_2_Pliki_Csharp\Zadanie_2_Pliki_Csharp\obj\Debug\net5.0\Zadanie_2_Pliki_Csharp.csproj.AssemblyReference.cache
+C:\Users\olama\source\repos\Zadanie_2_Pliki_Csharp\Zadanie_2_Pliki_Csharp\obj\Debug\net5.0\Zadanie_2_Pliki_Csharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\olama\source\repos\Zadanie_2_Pliki_Csharp\Zadanie_2_Pliki_Csharp\obj\Debug\net5.0\Zadanie_2_Pliki_Csharp.AssemblyInfoInputs.cache
+C:\Users\olama\source\repos\Zadanie_2_Pliki_Csharp\Zadanie_2_Pliki_Csharp\obj\Debug\net5.0\Zadanie_2_Pliki_Csharp.AssemblyInfo.cs
+C:\Users\olama\source\repos\Zadanie_2_Pliki_Csharp\Zadanie_2_Pliki_Csharp\obj\Debug\net5.0\Zadanie_2_Pliki_Csharp.csproj.CoreCompileInputs.cache
+C:\Users\olama\source\repos\Zadanie_2_Pliki_Csharp\Zadanie_2_Pliki_Csharp\obj\Debug\net5.0\Zadanie_2_Pliki_Csharp.dll
+C:\Users\olama\source\repos\Zadanie_2_Pliki_Csharp\Zadanie_2_Pliki_Csharp\obj\Debug\net5.0\refint\Zadanie_2_Pliki_Csharp.dll
+C:\Users\olama\source\repos\Zadanie_2_Pliki_Csharp\Zadanie_2_Pliki_Csharp\obj\Debug\net5.0\Zadanie_2_Pliki_Csharp.pdb
+C:\Users\olama\source\repos\Zadanie_2_Pliki_Csharp\Zadanie_2_Pliki_Csharp\obj\Debug\net5.0\Zadanie_2_Pliki_Csharp.genruntimeconfig.cache
+C:\Users\olama\source\repos\Zadanie_2_Pliki_Csharp\Zadanie_2_Pliki_Csharp\obj\Debug\net5.0\ref\Zadanie_2_Pliki_Csharp.dll

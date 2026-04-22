@@ -1,0 +1,5 @@
+﻿  Zadanie_1_Stos_C++.cpp
+C:\Users\olama\source\repos\Zadanie_1_Stos_C++\Zadanie_1_Stos_C++\Zadanie_1_Stos_C++.cpp(63,14): error C2228: po lewej ".top" musi być typ struct/union
+C:\Users\olama\source\repos\Zadanie_1_Stos_C++\Zadanie_1_Stos_C++\Zadanie_1_Stos_C++.cpp(63,14): message : typ to "stos *"
+C:\Users\olama\source\repos\Zadanie_1_Stos_C++\Zadanie_1_Stos_C++\Zadanie_1_Stos_C++.cpp(63,14): message : czy zamiast tego miał być użyty "->"?
+C:\Users\olama\source\repos\Zadanie_1_Stos_C++\Zadanie_1_Stos_C++\Zadanie_1_Stos_C++.cpp(68,15): warning C4244: "argument": konwersja z "time_t" do "unsigned int", możliwa utrata danych

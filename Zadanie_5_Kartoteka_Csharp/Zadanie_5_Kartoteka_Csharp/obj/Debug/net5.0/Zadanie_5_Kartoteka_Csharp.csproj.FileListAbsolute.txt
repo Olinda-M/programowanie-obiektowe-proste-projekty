@@ -1,0 +1,16 @@
+C:\Users\olama\source\repos\Zadanie_5_Kartoteka_Csharp\Zadanie_5_Kartoteka_Csharp\obj\Debug\net5.0\Zadanie_5_Kartoteka_Csharp.csproj.AssemblyReference.cache
+C:\Users\olama\source\repos\Zadanie_5_Kartoteka_Csharp\Zadanie_5_Kartoteka_Csharp\obj\Debug\net5.0\Zadanie_5_Kartoteka_Csharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\olama\source\repos\Zadanie_5_Kartoteka_Csharp\Zadanie_5_Kartoteka_Csharp\obj\Debug\net5.0\Zadanie_5_Kartoteka_Csharp.AssemblyInfoInputs.cache
+C:\Users\olama\source\repos\Zadanie_5_Kartoteka_Csharp\Zadanie_5_Kartoteka_Csharp\obj\Debug\net5.0\Zadanie_5_Kartoteka_Csharp.AssemblyInfo.cs
+C:\Users\olama\source\repos\Zadanie_5_Kartoteka_Csharp\Zadanie_5_Kartoteka_Csharp\obj\Debug\net5.0\Zadanie_5_Kartoteka_Csharp.csproj.CoreCompileInputs.cache
+C:\Users\olama\source\repos\Zadanie_5_Kartoteka_Csharp\Zadanie_5_Kartoteka_Csharp\bin\Debug\net5.0\Zadanie_5_Kartoteka_Csharp.exe
+C:\Users\olama\source\repos\Zadanie_5_Kartoteka_Csharp\Zadanie_5_Kartoteka_Csharp\bin\Debug\net5.0\Zadanie_5_Kartoteka_Csharp.deps.json
+C:\Users\olama\source\repos\Zadanie_5_Kartoteka_Csharp\Zadanie_5_Kartoteka_Csharp\bin\Debug\net5.0\Zadanie_5_Kartoteka_Csharp.runtimeconfig.json
+C:\Users\olama\source\repos\Zadanie_5_Kartoteka_Csharp\Zadanie_5_Kartoteka_Csharp\bin\Debug\net5.0\Zadanie_5_Kartoteka_Csharp.runtimeconfig.dev.json
+C:\Users\olama\source\repos\Zadanie_5_Kartoteka_Csharp\Zadanie_5_Kartoteka_Csharp\bin\Debug\net5.0\Zadanie_5_Kartoteka_Csharp.dll
+C:\Users\olama\source\repos\Zadanie_5_Kartoteka_Csharp\Zadanie_5_Kartoteka_Csharp\bin\Debug\net5.0\Zadanie_5_Kartoteka_Csharp.pdb
+C:\Users\olama\source\repos\Zadanie_5_Kartoteka_Csharp\Zadanie_5_Kartoteka_Csharp\obj\Debug\net5.0\Zadanie_5_Kartoteka_Csharp.dll
+C:\Users\olama\source\repos\Zadanie_5_Kartoteka_Csharp\Zadanie_5_Kartoteka_Csharp\obj\Debug\net5.0\refint\Zadanie_5_Kartoteka_Csharp.dll
+C:\Users\olama\source\repos\Zadanie_5_Kartoteka_Csharp\Zadanie_5_Kartoteka_Csharp\obj\Debug\net5.0\Zadanie_5_Kartoteka_Csharp.pdb
+C:\Users\olama\source\repos\Zadanie_5_Kartoteka_Csharp\Zadanie_5_Kartoteka_Csharp\obj\Debug\net5.0\Zadanie_5_Kartoteka_Csharp.genruntimeconfig.cache
+C:\Users\olama\source\repos\Zadanie_5_Kartoteka_Csharp\Zadanie_5_Kartoteka_Csharp\obj\Debug\net5.0\ref\Zadanie_5_Kartoteka_Csharp.dll
